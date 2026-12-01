@@ -1,0 +1,8 @@
+{
+  "path": "vendor/qcom/opensource/pal",
+  "repository": "cloyuri_android_vendor_qcom_opensource_pal",
+  "source_revision": "8ffa5a9d88e7cee2aeaa944316942fba880641a3",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [],
+  "verified_upstream_test_keys": []
+}
